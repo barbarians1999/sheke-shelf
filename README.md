@@ -1,4 +1,10 @@
-# 社科书架
+# 社科书架（旧地址归档，已停止维护）
+
+> **站点迁移公告（公示期一个月：2026年11月28日—2026年12月28日）**
+>
+> 社科书架已迁移至新地址：<https://merryrevolution.github.io/sheke-shelf/>
+>
+> 本旧仓库及旧网址今后将不再更新与维护，请前往新地址阅读与收藏。
 
 ## 网站
 
@@ -6,7 +12,7 @@
 
 ## 友情链接
 
-[左人书架 GitHub Pages](https://barbarians1999.github.io/zuoren-shelf/)
+[左人书架 GitHub Pages](https://merryrevolution.github.io/zuoren-shelf/)
 
 ## 西方哲学史注释
 

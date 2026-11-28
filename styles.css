@@ -235,3 +235,18 @@ button:active { transform: translateY(1px); }
   .brand-heading { width: 100%; justify-content: space-between; gap: .5rem; }
   .theme-toggle { font-size: .8rem; }
 }
+
+.migration-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .35rem .5rem;
+  padding: .75rem max(1rem, calc((100% - min(calc(100% - 4rem), 112rem)) / 2));
+  background: var(--surface-raised);
+  color: var(--ink);
+  border-bottom: 3px solid var(--accent);
+  font-size: .92rem;
+  line-height: 1.6;
+}
+.migration-notice strong { color: var(--accent-strong); }
+.migration-notice a { color: var(--accent-strong); font-weight: 700; text-underline-offset: .2em; overflow-wrap: anywhere; }
